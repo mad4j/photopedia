@@ -5,6 +5,8 @@ are you able to guess the photographer behind each photo?
 
 Please visit https://mad4j.github.io/photopedia/
 
+The site is published by GitHub Pages from the `master` branch (Settings → Pages → Deploy from a branch → `master` / `(root)`). Don't publish from a feature branch: deleting it takes the site offline.
+
 ## Install Jekyll on Ubuntu
 
 Get your system updated:

@@ -7,7 +7,6 @@ shots:
     - hamilton-02.jpg
     - hamilton-03.jpg
     - hamilton-04.jpg
-    - hamilton-05.jpg
 references:
     - name: Wikipedia
       url: https://en.wikipedia.org/wiki/David_Hamilton_(photographer)
